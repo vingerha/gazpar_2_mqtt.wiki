@@ -1,6 +1,6 @@
 ## 1. MQTT 
 
-### Measures :
+### Measures
 
 Last measures :
 
@@ -72,7 +72,7 @@ Calculated thresold measures :
 
 Note : thresold percentage can be editable in environment variable
 
-### Status:
+### Status
 
 | Topic | Description |
 | --- | --- |
@@ -87,14 +87,14 @@ Have a look to [Home Assistant Mqtt discovery documentation](https://www.home-as
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/830d1644-5cd2-4b49-8250-1ee557312ca0)
 
 
-### Device :
+### Device
 | Device name | Device ID | Model | Manufacturer |
 | --- | --- | --- | --- |
 | gazpar | gazpar_PCE | PCE | GRDF |
 
 Note : you can replace the default device name *gazpar* by editing the related parameter.
 
-### List of entities :
+### List of entities
 
 Last informative measure entities :
 
