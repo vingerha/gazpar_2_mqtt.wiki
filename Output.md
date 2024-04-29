@@ -1,4 +1,4 @@
-## MQTT 
+## 1. MQTT 
 
 ### Measures :
 
@@ -80,7 +80,7 @@ Note : thresold percentage can be editable in environment variable
 | gazpar/PCE/status/value | Last execution status of  gazpar2mqtt (ON or OFF) |
 
 
-## Home Assistant (discovery mode)
+## 2. Home Assistant (discovery mode)
 
 Gazpar2mqtt provides Home Assistant compatible Mqtt devices. The discovery function enable to use MQTT devices with a minimal configuration effort.
 Have a look to [Home Assistant Mqtt discovery documentation](https://www.home-assistant.io/docs/mqtt/discovery/).
@@ -165,3 +165,12 @@ Calculated thresold measures :
 | gazpar_PCE_previous_month_thresold | Binary sensor | Problem | Warning when energy consumption is higher than 80% of the thresold of previous month  |
 
 Note : thresold percentage can be editable in environment variable. 
+
+## 3. InfluxDb & Grafana (not yet tested)
+
+You can activate export of data to your InfluxDb v2 database. InfluxDb v1 is currently not supported.
+
+Example of a Grafana dashboard using InfluxDb v2 and gazpar2mqtt measures :
+<img src="res/grafana_sample.png?raw=true" width="70%">
+
+To integrate this dashboard into Grafana, copy/paste content of file [grafana_sample.json](https://github.com/yukulehe/gazpar2mqtt/blob/main/sample/grafana_sample.json).
