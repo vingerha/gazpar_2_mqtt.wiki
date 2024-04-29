@@ -82,10 +82,10 @@ Note : thresold percentage can be editable in environment variable
 
 ## Home Assistant (discovery mode)
 
-![HA_logo](https://user-images.githubusercontent.com/31646663/141127001-6f868a1a-1820-45bc-9f3b-c3ee2a4d2d06.png)
-
 Gazpar2mqtt provides Home Assistant compatible Mqtt devices. The discovery function enable to use MQTT devices with a minimal configuration effort.
 Have a look to [Home Assistant Mqtt discovery documentation](https://www.home-assistant.io/docs/mqtt/discovery/).
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/830d1644-5cd2-4b49-8250-1ee557312ca0)
+
 
 ### Device :
 | Device name | Device ID | Model | Manufacturer |
