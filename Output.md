@@ -173,4 +173,4 @@ You can activate export of data to your InfluxDb v2 database. InfluxDb v1 is cur
 Example of a Grafana dashboard using InfluxDb v2 and gazpar2mqtt measures :
 <img src="res/grafana_sample.png?raw=true" width="70%">
 
-To integrate this dashboard into Grafana, copy/paste content of file [grafana_sample.json](https://github.com/yukulehe/gazpar2mqtt/blob/main/sample/grafana_sample.json).
+To integrate this dashboard into Grafana, copy/paste content of file [grafana_sample.json](https://github.com/vingerha/gazpar_2_mqtt/blob/main/sample/grafana_sample.json).
