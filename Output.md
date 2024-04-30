@@ -183,7 +183,11 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 
 In order to use long term statistics, you need to use the appropirate parameters in docker-compose.yml (or param.py)
 Create a Long Term Access token in HA and use that.
-When using 'debug: true' in the setup then you will see that statistics are pushed
+When using 'debug: true' in the setup then you will see that statistics are pushed, example
+```
+DEBUG Writing HA LTS for PCE: xxxxxxxxxxxxxx, sensor name: sensor.gazpar2mqtt_total, data: {'has_mean': False, 'has_sum': True, 'statistic_id': 'sensor.gazpar2mqtt_total_xxxxxxxxxxxxxx', 'unit_of_measurement': 'm³', 'source': 'recorder', 'stats': [{'start': '2023-02-04T00:00:00+0000', 'state': 4.21, 'sum': 7}, {'start': '2023-02-05T00:00:00+0000', 'state': 6.98, 'sum': 14}, {'start': '2023-02-06T00:00:00+0000', 'state': 5.63, 'sum': 19}, {'start': '2023-02-07T00:00:00+0000', 'state': 6.09, 'sum': 26}, {'start': '2023-02-08T00:00:00+0000', 'state': 7.43, 'sum': 33}, {'start': '2023-02-09T00:00:00+0000', 'state': 8.56, 'sum': 42}, {'start': '2023-02-10T00:00:00+0000', 'state': 7.79, 'sum': 49}, {'start': '2023-02-11T00:00:00+0000', 'state': 6.84, 'sum': 56}, {'start': '2023-02-12T00:00:00+0000', 'state': 5.85, 'sum': 62}, {'start': '2023-02-13T00:00:00+0000', '
+........................
+```
 After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
 Notes:
 - although the URI is mentioned as a parameter, please donot change it unless this has changed on HA side
