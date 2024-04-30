@@ -183,6 +183,8 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 
 In order to use long term statistics, you need to use the appropirate parameters in docker-compose.yml (or param.py)
 Create a Long Term Access token in HA and use that.
+When using 'debug: true' in the setup then you will see that statistics are pushed
+After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
 Notes:
-- although the URI is mentioned as a paraments, please donot change unless this has changed on HA side
-- make sure you have actiavted the API as well, see here: https://www.home-assistant.io/integrations/api/
+- although the URI is mentioned as a parameter, please donot change it unless this has changed on HA side
+- make sure you have activated the API as well, see here: https://www.home-assistant.io/integrations/api/
