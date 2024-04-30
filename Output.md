@@ -179,7 +179,7 @@ Example of a Grafana dashboard using InfluxDb v2 and gazpar2mqtt measures :
 
 To integrate this dashboard into Grafana, copy/paste content of file [grafana_sample.json](https://github.com/vingerha/gazpar_2_mqtt/blob/main/sample/grafana_sample.json).
 
-## Long Term Statistics
+## 4. Long Term Statistics
 
 In order to use long term statistics, you need to use the appropirate parameters in docker-compose.yml (or param.py)
 Create a Long Term Access token in HA and use that.
