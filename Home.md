@@ -9,4 +9,7 @@ How to set it up
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/004548a6-2198-4bae-b041-1706f87c13a8)
 
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/c7a3b47a-d287-428f-87f7-77e783f890be)
+
+
 
