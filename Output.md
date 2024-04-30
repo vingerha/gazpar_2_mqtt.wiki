@@ -173,12 +173,16 @@ If you have connection issues try adding this to the service section in docker-c
 ```
 network_mode = "host"
 ```
-
-## 4. Grafana (not yet tested)
-
-
-
+### 3b. Grafana (not yet tested)
 Example of a Grafana dashboard using InfluxDb v2 and gazpar2mqtt measures :
 <img src="res/grafana_sample.png?raw=true" width="70%">
 
 To integrate this dashboard into Grafana, copy/paste content of file [grafana_sample.json](https://github.com/vingerha/gazpar_2_mqtt/blob/main/sample/grafana_sample.json).
+
+## Long Term Statistics
+
+In order to use long term statistics, you need to use the appropirate parameters in docker-compose.yml (or param.py)
+Create a Long Term Access token in HA and use that.
+Notes:
+- although the URI is mentioned as a paraments, please donot change unless this has changed on HA side
+- make sure you have actiavted the API as well, see here: https://www.home-assistant.io/integrations/api/
