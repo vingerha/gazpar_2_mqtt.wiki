@@ -166,9 +166,17 @@ Calculated thresold measures :
 
 Note : thresold percentage can be editable in environment variable. 
 
-## 3. InfluxDb & Grafana (not yet tested)
+## 3. InfluxDb 
 
 You can activate export of data to your InfluxDb v2 database. InfluxDb v1 is currently not supported.
+If you have connection issues try adding this to the service section in docker-compose.yml
+```
+network_mode = "host"
+```
+
+## 4. Grafana (not yet tested)
+
+
 
 Example of a Grafana dashboard using InfluxDb v2 and gazpar2mqtt measures :
 <img src="res/grafana_sample.png?raw=true" width="70%">
