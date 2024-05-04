@@ -1,4 +1,4 @@
-urrently, parameters can be provided by command's arguments or by the OS's environment variables.
+Currently, parameters can be provided by command's arguments or by the OS's environment variables.
 
 Mandatory :
 
