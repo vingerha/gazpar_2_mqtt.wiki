@@ -23,8 +23,8 @@ Optionnels :
 | **MQTT_SSL**            | Activer la connexion MQTT SSL                                       | False                |
 | **STANDALONE_MODE**     | Activer le mode de publication autonome                    | True                 |
 | **HASS_DISCOVERY**      | Activer le mode de découverte Home Assistant nécessaite aussi prefix et device name | False                |
-| **HASS_PREFIX**         | Préfixe du sujet Home Assistant   (pour HASS_DICOVERY)                                 | homeassistant        |
-| **HASS_DEVICE_NAME**    | Nom de l'appareil Home Assistant    (pour HASS_DICOVERY)                                 | gazpar               |
+| **HASS_PREFIX**         | Préfixe du sujet Home Assistant (pour HASS_DISCOVERY)                                 | homeassistant        |
+| **HASS_DEVICE_NAME**    | Nom de l'appareil Home Assistant (pour HASS_DISCOVERY)                                 | gazpar               |
 | **HASS_LTS**            | Activer l'export vers les statistiques à long terme HA                   | False                |
 | **HASS_LTS_TOKEN**      | Jeton d'accès longue durée HA de l'hôte ci-dessous                   | ""                   |
 | **HASS_LTS_URI**        | URI Home Assistant pour LTS                                 | /api/services/recorder/import_statistics |
