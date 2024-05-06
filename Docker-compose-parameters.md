@@ -21,10 +21,10 @@ Optional :
 | **MQTT_QOS**            | QOS for message publishing (0, 1 or 2)                | 1                    |
 | **MQTT_RETAIN**         | Retain flag                                           | False                |
 | **MQTT_SSL**            | Enable MQTT SSL connexion                             | False                |
-| **STANDALONE_MODE**     | Enable standalone publication mode, requires prefix and device name                  | True                 |
-| **HASS_DISCOVERY**      | Enable Home assistant dicovery mode (HASS_DISCOVERY)  | False                |
+| **STANDALONE_MODE**     | Enable standalone publication mode                 | True                 |
+| **HASS_DISCOVERY**      | Enable Home assistant dicovery mode, requires prefix and device name  | False                |
 | **HASS_PREFIX**         | Home assistant topic prefix (HASS_DISCOVERY)          | homeassistant        |
-| **HASS_DEVICE_NAME**    | Home assistant device name                            | gazpar               |
+| **HASS_DEVICE_NAME**    | Home assistant device name (HASS_DISCOVERY)       | gazpar               |
 | **HASS_LTS**            | enable export to HA long Term Stats                   | False                |
 | **HASS_LTS_TOKEN**      | HA Long Lived Access token from host below            | ""                   |
 | **HASS_LTS_URI**        | Home assistant uri for LTS                            |/api/services/recorder/import_statistics|
