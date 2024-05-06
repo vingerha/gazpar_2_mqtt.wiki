@@ -22,7 +22,7 @@ Optionnels :
 | **MQTT_RETAIN**         | Indicateur de rétention                                           | False                |
 | **MQTT_SSL**            | Activer la connexion MQTT SSL                                       | False                |
 | **STANDALONE_MODE**     | Activer le mode de publication autonome                    | True                 |
-| **HASS_DISCOVERY**      | Activer le mode de découverte Home Assistant nécessaite aussi prefix et device name | False                |
+| **HASS_DISCOVERY**      | Activer le mode de découverte Home Assistant nécessite aussi prefix et device name | False                |
 | **HASS_PREFIX**         | Préfixe du sujet Home Assistant (pour HASS_DISCOVERY)                                 | homeassistant        |
 | **HASS_DEVICE_NAME**    | Nom de l'appareil Home Assistant (pour HASS_DISCOVERY)                                 | gazpar               |
 | **HASS_LTS**            | Activer l'export vers les statistiques à long terme HA                   | False                |
