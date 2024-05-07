@@ -185,7 +185,7 @@ Pour intégrer ce tableau de bord dans Grafana, copiez/collez le contenu du fich
 
 ## 4. Statistiques à long terme
 
-### Important: pour le moment l'import utilise l'api fourni par Spook. Il faut d'abord l'installer par [ICI](https://github.com/frenck/spook)
+### Important pour les versions antérieur de v0.5.0: l'import utilise l'api fourni par Spook. Il faut d'abord l'installer par [ICI](https://github.com/frenck/spook)
 
 Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
 Créez un jeton d'accès à long terme dans HA et utilisez-le.
