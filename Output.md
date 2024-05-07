@@ -181,7 +181,7 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 
 ## 4. Long Term Statistics
 
-### Important: at the moment the import uses an api provided by Spook, please install it from [HERE](https://github.com/frenck/spook)
+### Important for versions prior to v0.5.0 : at the moment the import uses an api provided by Spook, please install it from [HERE](https://github.com/frenck/spook)
 
 In order to use long term statistics, you need to use the appropriate parameters in docker-compose.yml (or param.py)
 Create a Long Term Access token in HA and use that.
