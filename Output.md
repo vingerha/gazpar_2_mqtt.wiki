@@ -187,7 +187,7 @@ Required params (webservice)
 ```
 HASS_LTS: True
 HASS_LTS_TOKEN: 98724kjhawelkj....etc.
-HASS_LTS_HOST: http://192.168.x.y/:8123
+HASS_LTS_HOST: http://192.168.x.y:8123
 ```
 Note: for the addon / config.yaml ... replace ':' with '='
 
