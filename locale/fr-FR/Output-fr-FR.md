@@ -191,7 +191,7 @@ Parmêtres nécessaires (webservice)
 ```
 HASS_LTS: True
 HASS_LTS_TOKEN: 98724kjhawelkj....etc.
-HASS_LTS_HOST: http://192.168.x.y/:8123
+HASS_LTS_HOST: http://192.168.x.y:8123
 ```
 Note: pour l'addon / config.yaml ... remplacez ':'  par '='
 
