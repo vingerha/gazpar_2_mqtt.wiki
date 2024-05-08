@@ -186,7 +186,7 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 Required params (webservice)
 ```
 HASS_LTS: True
-HASS_LTS_TOKEN: 98724kjhawelkj....etc.
+HASS_LTS_TOKEN: 98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
 HASS_LTS_HOST: http://192.168.x.y:8123
 ```
 Note: for the addon / config.yaml ... replace ':' with '='
