@@ -201,4 +201,6 @@ DEBUG Writing HA LTS for PCE: xxxxxxxxxxxxxx, sensor name: sensor.gazpar2mqtt_to
 After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f9bb3af4-7805-481a-95ca-64ce47bcaefb)
+
 
