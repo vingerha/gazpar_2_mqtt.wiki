@@ -199,6 +199,6 @@ DEBUG Writing HA LTS for PCE: xxxxxxxxxxxxxx, sensor name: sensor.gazpar2mqtt_to
 ........................
 ```
 After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
-Notes:
-- although the URI is mentioned as a parameter, please donot change it unless this has changed on HA side
-- make sure you have activated the API as well, see here: https://www.home-assistant.io/integrations/api/
+
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
+
