@@ -205,6 +205,5 @@ DEBUG Écriture HA LTS pour PCE : xxxxxxxxxxxxxx, nom du capteur : sensor.gazpar
 
 Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar2mqtttotal_[votre numéro pce], en notant que ce capteur n'existe que (!) en tant que statistique à long terme.
 
-Remarques :
-- bien que l'URI soit mentionné comme paramètre, veuillez ne pas le modifier à moins que cela n'ait changé du côté de HA
-- assurez-vous d'avoir également activé l'API, voir ici : [https://www.home-assistant.io/integrations/api/](https://www.home-assistant.io/integrations/api/)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/16cd919d-f0f4-45b1-a9dd-59570b10fd13)
+
