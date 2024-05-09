@@ -26,6 +26,7 @@ Optionnels :
 | **HASS_PREFIX**         | Préfixe du sujet Home Assistant (pour HASS_DISCOVERY)                                 | homeassistant        |
 | **HASS_DEVICE_NAME**    | Nom de l'appareil Home Assistant (pour HASS_DISCOVERY)                                 | gazpar               |
 | **HASS_LTS**            | Activer l'export vers les statistiques à long terme HA                   | False                |
+| **HASS_LTS_DELETE**            | Effacer les statistiques à long terme de HA pour tout les PCE           | False                |
 | **HASS_LTS_TOKEN**      | Jeton d'accès longue durée HA de l'hôte ci-dessous                   | ""                   |
 | **HASS_LTS_URI**        | URI Home Assistant pour LTS                                 | /api/services/recorder/import_statistics |
 | **HASS_LTS_HOST**       | Serveur/hôte Home Assistant                                       | http://192.168.x.y:8123 |
