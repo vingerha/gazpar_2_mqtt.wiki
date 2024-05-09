@@ -12,6 +12,7 @@ Optional :
 
 | Variable                | Description                                           | Default value        |
 |-------------------------|-------------------------------------------------------|----------------------|
+| **GRDF_STARTDATE**      | Date from which to collect (max 3y back in time)      | '2020-01-01' (format: YYYY-MM-DD) |
 | **SCHEDULE_TIME**       | Time for refreshing data everyday                     | None (format: HH:MM) |
 | **MQTT_PORT**           | Port of the MQTT broker                               | 1883                 |
 | **MQTT_TOPIC**          | Topic used as prefix                                  | gazpar               |
