@@ -1,4 +1,4 @@
-| [![en-US](https://images.emojiterra.com/twitter/v14.0/128px/1f1ec-1f1e7.png)](https://github.com/vingerha/gazpar_2_mqtt/wiki/Home)  | [![fr-FR](https://images.emojiterra.com/twitter/v14.0/128px/1f1eb-1f1f7.png)](https://github.com/vingerha/gazpar_2_mqtt/wiki/Home-fr-FR)| 
+| [![fr-FR](https://images.emojiterra.com/twitter/v14.0/128px/1f1eb-1f1f7.png)](https://github.com/vingerha/gazpar_2_mqtt/wiki/Home-fr-FR)| [![en-US](https://images.emojiterra.com/twitter/v14.0/128px/1f1ec-1f1e7.png)](https://github.com/vingerha/gazpar_2_mqtt/wiki/Home)  | 
 | --- | --- |
 | --- | --- |
 
