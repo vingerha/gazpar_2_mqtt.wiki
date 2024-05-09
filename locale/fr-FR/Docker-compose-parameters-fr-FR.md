@@ -12,6 +12,7 @@ Optionnels :
 
 | Variable                 | Description                                           | Valeur par défaut        |
 |-------------------------|-------------------------------------------------------|----------------------|
+| **GRDF_STARTDATE**      | Date début pour collecter (max 3y dans le passé)      | '2020-01-01' (format: YYYY-MM-DD) |
 | **SCHEDULE_TIME**       | Heure de rafraîchissement quotidien des données                     | Aucune (format : HH:MM) |
 | **MQTT_PORT**           | Port du broker MQTT                                           | 1883                 |
 | **MQTT_TOPIC**          | Sujet utilisé comme préfixe                                           | gazpar               |
