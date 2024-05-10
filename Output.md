@@ -203,4 +203,9 @@ After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[y
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f9bb3af4-7805-481a-95ca-64ce47bcaefb)
 
+## 5. Apexcharts
+
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/6ec8bfa7-5f3f-4f91-96fc-f221e695906b)
+
+
 
