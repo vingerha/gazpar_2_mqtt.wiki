@@ -208,3 +208,6 @@ Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/16cd919d-f0f4-45b1-a9dd-59570b10fd13)
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/944facc9-0fc0-408f-87c3-abd3b48d5cae)
 
+## 5. Apexcharts
+
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/a6537ec4-89ca-4ee2-939b-505faacb6e39)
