@@ -21,27 +21,6 @@ XXXX;2020-12-28;2021-01-25;0.03472;0.30
 XXXX;2021-01-26;2999-12-31;0.03733;0.35
 ```
 
-**2. Spécifiez le chemin du fichier dans les paramètres :**
-
-Une fois le fichier `prices.csv` rempli, vous devez spécifier son emplacement dans la configuration de gazpar2mqtt. Cela peut être fait de deux manières :
-
-   - **Docker Compose :**
-
-     Modifiez votre fichier `docker-compose.yml` et ajoutez la ligne suivante à la section `environment` :
-
-     ```yaml
-     PRICES_FILE: /chemin/vers/votre/prices.csv
-     ```
-
-     Remplacez `/chemin/vers/votre/prices.csv` par l'emplacement réel de votre fichier `prices.csv` sur votre système.
-
-   - **Autonome (non recommandé) :**
-
-     Modifiez le fichier `param.py` et mettez à jour la variable `PRICES_FILE` avec le chemin d'accès à votre fichier `prices.csv`.
-
-**Remarques importantes :**
-
-* Assurez-vous que le fichier `prices.csv` est accessible à l'utilisateur exécutant le script gazpar2mqtt.
-* Les informations de prix dans le fichier permettent à gazpar2mqtt d'estimer vos coûts de gaz plus précisément en fonction de votre structure tarifaire spécifique.
-
-En suivant ces étapes, vous pouvez utiliser gazpar2mqtt avec vos propres prix de l'énergie pour une analyse des coûts plus personnalisée de votre consommation de gaz.
+## Important: chemin vers le fichier prices.csv
+Poour docker/container: placez le dans le dossier définié pour /data (même endroit de votre bdd gazpar2mqtt.sqlite)
+Pour HAOS: placez le dans le dossier confg/gazpar_2_mqtt (même endroit de votre config.yaml)
