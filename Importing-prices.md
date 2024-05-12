@@ -12,4 +12,8 @@ XXXX;2019-11-28;2020-12-27;0.03713;0.25
 XXXX;2020-12-28;2021-01-25;0.03472;0.30
 XXXX;2021-01-26;2099-12-31;0.03733;0.35
 ``` 
-Then precise in parameters the path to the file prices.csv.
+
+## Important: proper location of the file
+- For docker/container (not HAOS): place your prices.csv in the path defined for /data (same location as your gazpar2mqtt.sqlite database)
+- For HAOS: place your prices.csv in the confg/gazpar_2_mqtt folder (same location as your config.yaml)
+
