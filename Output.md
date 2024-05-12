@@ -191,9 +191,9 @@ HASS_LTS_TOKEN: 98724kjhawelkj....etc. (use the Long Term Access token, generate
 ```
 Note: for the HAOS-addon:
 ```
-HASS_LTS: True
-HASS_LTS_HOST: "http://homeassistant.local:8123"
-HASS_LTS_TOKEN: 98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
+HASS_LTS=True
+HASS_LTS_HOST="http://homeassistant.local:8123"
+HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
 ```
 
 In order to use long term statistics, you need to use the appropriate parameters in docker-compose.yml (or param.py)
