@@ -203,7 +203,6 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (usitliser Long Term Access token)
 
 Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
 Créez un jeton d'accès à long terme dans HA et utilisez-le.
-Lorsque vous utilisez "debug: true" dans la configuration, vous verrez que les statistiques sont envoyées, par exemple :
 
 Statistiques généré:
 * sensor.[device]_[pce-alias]_consumption_stat : journalier en m3
