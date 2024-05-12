@@ -181,7 +181,8 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 
 ## 4. Long Term Statistics
 
-#### Important for versions prior to v0.5.0 : at the moment the import uses an api provided by Spook, please install it from [HERE](https://github.com/frenck/spook)
+In order to use long term statistics, you need to use the appropriate parameters in docker-compose.yml (or param.py)
+Create a Long Term Access token in HA and use that.
 
 Required params (webservice)
 ```
@@ -196,13 +197,17 @@ HASS_LTS_HOST="http://homeassistant.local:8123"
 HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
 ```
 
-In order to use long term statistics, you need to use the appropriate parameters in docker-compose.yml (or param.py)
-Create a Long Term Access token in HA and use that.
-When using 'debug: true' in the setup then you will see that statistics are pushed, example
-```
-DEBUG Writing HA LTS for PCE: xxxxxxxxxxxxxx, sensor name: sensor.gazpar2mqtt_total, data: {'has_mean': False, 'has_sum': True, 'statistic_id': 'sensor.gazpar2mqtt_total_xxxxxxxxxxxxxx', 'unit_of_measurement': 'm³', 'source': 'recorder', 'stats': [{'start': '2023-02-04T00:00:00+0000', 'state': 4.21, 'sum': 7}, {'start': '2023-02-05T00:00:00+0000', 'state': 6.98, 'sum': 14}, {'start': '2023-02-06T00:00:00+0000', 'state': 5.63, 'sum': 19}, {'start': '2023-02-07T00:00:00+0000', 'state': 6.09, 'sum': 26}, {'start': '2023-02-08T00:00:00+0000', 'state': 7.43, 'sum': 33}, {'start': '2023-02-09T00:00:00+0000', 'state': 8.56, 'sum': 42}, {'start': '2023-02-10T00:00:00+0000', 'state': 7.79, 'sum': 49}, {'start': '2023-02-11T00:00:00+0000', 'state': 6.84, 'sum': 56}, {'start': '2023-02-12T00:00:00+0000', 'state': 5.85, 'sum': 62}, {'start': '2023-02-13T00:00:00+0000', '
-........................
-```
+
+
+Generated statistics:
+
+* sensor.[device]_[pce-alias]_consumption_stat : for daily figures in m3
+* sensor.[device]_[pce-alias]_consumption_kwh_stat : for daily figures in kWh
+* sensor.[device]_[pce-alias]_consumption_cost_stat : daily cost
+* sensor.[device]_[pce-alias]_consumption_pub_stat : for periodic figures in m3
+* sensor.[device]_[pce-alias]_consumption_kwh_pub_stat : for periodic figures in kWh
+* sensor.[device]_[pce-alias]_consumption_cost_pub_stat : periodic cost
+
 After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
