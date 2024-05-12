@@ -186,10 +186,15 @@ To integrate this dashboard into Grafana, copy/paste content of file [grafana_sa
 Required params (webservice)
 ```
 HASS_LTS: True
+HASS_LTS_HOST: "http://192.168.x.y:8123"
 HASS_LTS_TOKEN: 98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
-HASS_LTS_HOST: http://192.168.x.y:8123
 ```
-Note: for the addon / config.yaml ... replace ':' with '='
+Note: for the HAOS-addon:
+```
+HASS_LTS: True
+HASS_LTS_HOST: "http://homeassistant.local:8123"
+HASS_LTS_TOKEN: 98724kjhawelkj....etc. (use the Long Term Access token, generated for the LTS_HOST below)
+```
 
 In order to use long term statistics, you need to use the appropriate parameters in docker-compose.yml (or param.py)
 Create a Long Term Access token in HA and use that.
