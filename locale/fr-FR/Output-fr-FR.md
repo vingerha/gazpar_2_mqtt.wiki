@@ -185,7 +185,8 @@ Pour intégrer ce tableau de bord dans Grafana, copiez/collez le contenu du fich
 
 ## 4. Statistiques à long terme
 
-#### Important pour les versions antérieur de v0.5.0: l'import utilise l'api fourni par Spook. Il faut d'abord l'installer par [ICI](https://github.com/frenck/spook)
+Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
+Créez un jeton d'accès à long terme dans HA et utilisez-le.
 
 Parmêtres nécessaires (webservice)
 ```
@@ -200,9 +201,6 @@ HASS_LTS=True
 HASS_LTS_HOST="http://homeassistant.local:8123"
 HASS_LTS_TOKEN=98724kjhawelkj....etc. (usitliser Long Term Access token)
 ```
-
-Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
-Créez un jeton d'accès à long terme dans HA et utilisez-le.
 
 Statistiques généré:
 * sensor.[device]_[pce-alias]_consumption_stat : journalier en m3
