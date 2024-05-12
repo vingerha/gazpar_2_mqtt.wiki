@@ -190,18 +190,28 @@ Pour intégrer ce tableau de bord dans Grafana, copiez/collez le contenu du fich
 Parmêtres nécessaires (webservice)
 ```
 HASS_LTS: True
-HASS_LTS_TOKEN: 98724kjhawelkj....etc. (utiliser le Long Term Access Token, cée pour le LTS_HOST)
-HASS_LTS_HOST: http://192.168.x.y:8123 
+HASS_LTS_HOST: "http://192.168.x.y:8123"
+HASS_LTS_TOKEN: 98724kjhawelkj....etc. (usitliser Long Term Access token)
 ```
-Note: pour l'addon / config.yaml ... remplacez ':'  par '='
+
+Pour HAOS:
+```
+HASS_LTS=True
+HASS_LTS_HOST="http://homeassistant.local:8123"
+HASS_LTS_TOKEN=98724kjhawelkj....etc. (usitliser Long Term Access token)
+```
 
 Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
 Créez un jeton d'accès à long terme dans HA et utilisez-le.
 Lorsque vous utilisez "debug: true" dans la configuration, vous verrez que les statistiques sont envoyées, par exemple :
-```
-DEBUG Writing HA LTS for PCE: xxxxxxxxxxxxxx, sensor name: sensor.gazpar2mqtt_total, data: {'has_mean': False, 'has_sum': True, 'statistic_id': 'sensor.gazpar2mqtt_total_xxxxxxxxxxxxxx', 'unit_of_measurement': 'm³', 'source': 'recorder', 'stats': [{'start': '2023-02-04T00:00:00+0000', 'state': 4.21, 'sum': 7}, {'start': '2023-02-05T00:00:00+0000', 'state': 6.98, 'sum': 14}, {'start': '2023-02-06T00:00:00+0000', 'state': 5.63, 'sum': 19}, {'start': '2023-02-07T00:00:00+0000', 'state': 6.09, 'sum': 26}, {'start': '2023-02-08T00:00:00+0000', 'state': 7.43, 'sum': 33}, {'start': '2023-02-09T00:00:00+0000', 'state': 8.56, 'sum': 42}, {'start': '2023-02-10T00:00:00+0000', 'state': 7.79, 'sum': 49}, {'start': '2023-02-11T00:00:00+0000', 'state': 6.84, 'sum': 56}, {'start': '2023-02-12T00:00:00+0000', 'state': 5.85, 'sum': 62}, {'start': '2023-02-13T00:00:00+0000', '
-........................
-```
+
+Statistiques généré:
+* sensor.[device]_[pce-alias]_consumption_stat : journalier en m3
+* sensor.[device]_[pce-alias]_consumption_kwh_stat : journalier en kWh
+* sensor.[device]_[pce-alias]_consumption_cost_stat : coût journalier 
+* sensor.[device]_[pce-alias]_consumption_pub_stat : périodiques en m3
+* sensor.[device]_[pce-alias]_consumption_kwh_pub_stat : périodiques en kWh
+* sensor.[device]_[pce-alias]_consumption_cost_pub_stat : coût périodique
 
 Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar2mqtttotal_[votre numéro pce], en notant que ce capteur n'existe que (!) en tant que statistique à long terme.
 
