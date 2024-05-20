@@ -193,14 +193,14 @@ Pour docker / container: dans votre docker-compose.yaml
 ```
 HASS_LTS: True
 HASS_LTS_HOST: "http://192.168.x.y:8123"
-HASS_LTS_TOKEN: 98724kjhawelkj....etc. (utilisez Long Term Access token)
+HASS_LTS_TOKEN: 98724kjhawelkj....etc. (utilisez Jeton d'accès longue durée)
 ```
 
 Pour HAOS, dans le fichier config.yaml, dossier /config/gazpar_2_mqtt 
 ```
 HASS_LTS=True
 HASS_LTS_HOST="http://homeassistant.local:8123"
-HASS_LTS_TOKEN=98724kjhawelkj....etc. (utilisez Long Term Access token)
+HASS_LTS_TOKEN=98724kjhawelkj....etc. (utilisez Jeton d'accès longue durée)
 ```
 
 Statistiques généré:
