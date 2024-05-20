@@ -130,13 +130,10 @@ Entités de mesure de calendrier :
 | gazpar_PCE_current_week_gas | Capteur | Gaz | Consommation de gaz en m3 de la semaine en cours |
 | gazpar_PCE_previous_week_gas | Capteur | Gaz | Consommation de gaz en m3 de la semaine précédente |
 | gazpar_PCE_current_week_last_year_gas | Capteur | Gaz | Consommation de gaz en m3 de la semaine en cours, il y a 1 an |
-| gazpar_PCE_current_day_1_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -1 |
-| gazpar_PCE_current_day_2_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -2 |
-| gazpar_PCE_current_day_3_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -3 |
-| gazpar_PCE_current_day_4_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -4 |
-| gazpar_PCE_current_day_5_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -5 |
-| gazpar_PCE_current_day_6_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -6 |
-| gazpar_PCE_current_day_7_gas | Capteur | Gaz | Consommation de gaz en m3 du jour -7 |
+| gazpar_PCE_day_1_gas | Sensor | Gas | Consommation de gaz en m3 du jour -1 |
+| gazpar_PCE_day_x_gas | Sensor | Gas | Consommation de gaz en m3 du jour -x (max 7d hist.) |
+| gazpar_PCE_day_1_gas_gross | Sensor | Gas | Consommation gross de gaz en m3 du jour -1 |
+| gazpar_PCE_day_x_gas_gross | Sensor | Gas | Consommation gross de gaz en m3 du jour -x (max 7d hist.) |
 
 
 Entités de mesure à fenêtre mobile :
