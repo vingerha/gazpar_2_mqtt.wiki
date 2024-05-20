@@ -204,12 +204,14 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (usitliser Long Term Access token)
 ```
 
 Statistiques généré:
-* sensor.[device]_[pce-alias]_consumption_stat : journalier en m3
-* sensor.[device]_[pce-alias]_consumption_kwh_stat : journalier en kWh
-* sensor.[device]_[pce-alias]_consumption_cost_stat : coût journalier 
-* sensor.[device]_[pce-alias]_consumption_pub_stat : périodiques en m3
-* sensor.[device]_[pce-alias]_consumption_kwh_pub_stat : périodiques en kWh
-* sensor.[device]_[pce-alias]_consumption_cost_pub_stat : coût périodique
+| Nom | Contien|
+| ---| ---| 
+|sensor.[device]_[pce-alias]_consumption_stat | journalier en m3|
+|sensor.[device]_[pce-alias]_consumption_kwh_stat | journalier en kWh|
+|sensor.[device]_[pce-alias]_consumption_cost_stat | coût journalier|
+|sensor.[device]_[pce-alias]_consumption_pub_stat | périodiques en m3|
+|sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | périodiques en kWh|
+|sensor.[device]_[pce-alias]_consumption_cost_pub_stat | coût périodiquet|
 
 Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar2mqtttotal_[votre numéro pce], en notant que ce capteur n'existe que (!) en tant que statistique à long terme.
 
