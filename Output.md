@@ -129,13 +129,10 @@ Calendar measure entities :
 | gazpar_PCE_current_week_gas | Sensor | Gas | Gas consumption in m3 of current week |
 | gazpar_PCE_previous_week_gas | Sensor | Gas | Gas consumption in m3 of current week |
 | gazpar_PCE_current_week_last_year_gas | Sensor | Gas | Gas consumption in m3 of current week, 1 year ago |
-| gazpar_PCE_current_day_1_gas | Sensor | Gas | Gas consumption in m3 of day -1 |
-| gazpar_PCE_current_day_2_gas | Sensor | Gas | Gas consumption in m3 of day -2 |
-| gazpar_PCE_current_day_3_gas | Sensor | Gas | Gas consumption in m3 of day -3 |
-| gazpar_PCE_current_day_4_gas | Sensor | Gas | Gas consumption in m3 of day -4 |
-| gazpar_PCE_current_day_5_gas | Sensor | Gas | Gas consumption in m3 of day -5 |
-| gazpar_PCE_current_day_6_gas | Sensor | Gas | Gas consumption in m3 of day -6 |
-| gazpar_PCE_current_day_7_gas | Sensor | Gas | Gas consumption in m3 of day -7 |
+| gazpar_PCE_day_1_gas | Sensor | Gas | Gas consumption based on index in m3 of day -1 |
+| gazpar_PCE_day_x_gas | Sensor | Gas | Gas consumption based on index in m3 of day -x (max 7d back) |
+| gazpar_PCE_day_1_gas_gross | Sensor | Gas | Gas gross consumption in m3 of day -1 |
+| gazpar_PCE_day_x_gas_gross | Sensor | Gas | Gas gross consumption in m3 of day -x (max 7d back) |
 
 
 Rolling measure entities :
