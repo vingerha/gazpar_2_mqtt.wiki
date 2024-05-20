@@ -200,13 +200,14 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated
 
 
 Generated statistics:
-
-* sensor.[device]_[pce-alias]_consumption_stat : for daily figures in m3
-* sensor.[device]_[pce-alias]_consumption_kwh_stat : for daily figures in kWh
-* sensor.[device]_[pce-alias]_consumption_cost_stat : daily cost
-* sensor.[device]_[pce-alias]_consumption_pub_stat : for periodic figures in m3
-* sensor.[device]_[pce-alias]_consumption_kwh_pub_stat : for periodic figures in kWh
-* sensor.[device]_[pce-alias]_consumption_cost_pub_stat : periodic cost
+| Nom | Contien|
+| ---| ---| 
+|sensor.[device]_[pce-alias]_consumption_stat | for daily figures in m3|
+|sensor.[device]_[pce-alias]_consumption_kwh_stat | for daily figures in kWh|
+|sensor.[device]_[pce-alias]_consumption_cost_stat | daily cost|
+|sensor.[device]_[pce-alias]_consumption_pub_stat | for periodic figures in m3|
+|sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | for periodic figures in kWh|
+|sensor.[device]_[pce-alias]_consumption_cost_pub_stat | periodic cost|
 
 After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
 
