@@ -220,7 +220,7 @@ Statistiques généré:
 Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar2mqtttotal_[votre numéro pce], en notant que ce capteur n'existe que (!) en tant que statistique à long terme.
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/16cd919d-f0f4-45b1-a9dd-59570b10fd13)
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/944facc9-0fc0-408f-87c3-abd3b48d5cae)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f6d858d1-0d9a-486c-8e1d-faba555db0e1)
 
 ## 5. Apexcharts
 
