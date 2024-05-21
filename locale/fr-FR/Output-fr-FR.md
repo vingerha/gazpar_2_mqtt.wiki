@@ -83,9 +83,9 @@ Remarque : le pourcentage de seuil peut être modifié dans la variable d'enviro
 
 Config:
 ```
-HASS_DISCOVERY > True
-HASS_PREFIX > homeassistant
-HASS_DEVICE_NAME > gazpar
+HASS_DISCOVERY = True (ou : pour dockercompose)
+HASS_PREFIX = homeassistant
+HASS_DEVICE_NAME = gazpar
 ```
 
 Gazpar2mqtt fournit des appareils compatibles MQTT pour Home Assistant. La fonction de découverte permet d'utiliser des appareils MQTT avec un minimum de configuration.
