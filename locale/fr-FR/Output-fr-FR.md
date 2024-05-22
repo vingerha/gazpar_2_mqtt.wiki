@@ -217,7 +217,7 @@ Statistiques généré:
 |sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | périodiques en kWh|
 |sensor.[device]_[pce-alias]_consumption_cost_pub_stat | coût périodiquet|
 
-Ensuite, vous pouvez ajouter le capteur à votre tableau de bord : sensor.gazpar2mqtttotal_[votre numéro pce], en notant que ce capteur n'existe que (!) en tant que statistique à long terme.
+Vous pouvez ajouter ces capteurs à votre tableau d'Energie.
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f6d858d1-0d9a-486c-8e1d-faba555db0e1)
 
