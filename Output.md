@@ -195,7 +195,6 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated
 ```
 
 
-
 Generated statistics:
 | Nom | Contien|
 | ---| ---| 
@@ -206,7 +205,7 @@ Generated statistics:
 |sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | for periodic figures in kWh|
 |sensor.[device]_[pce-alias]_consumption_cost_pub_stat | periodic cost|
 
-After that, you can add the sensor to your dashboard: sensor.gazpar2mqtttotal_[your pce number], noting that this sensor only (!) exists as a long term statistic
+You can add these sensor to your Energy dashboard, noting that this sensor only (!) exists as a long term statistic
 
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
 ![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f9bb3af4-7805-481a-95ca-64ce47bcaefb)
