@@ -207,15 +207,19 @@ HASS_LTS_HOST="http://homeassistant.local:8123"
 HASS_LTS_TOKEN=98724kjhawelkj....etc. (utilisez Jeton d'accès longue durée)
 ```
 
-Statistiques généré:
+Statistiques générés pur les chiffres 'journalier':
 | Nom | Contien|
 | ---| ---| 
 |sensor.[device]_[pce-alias]_consumption_stat | journalier en m3|
 |sensor.[device]_[pce-alias]_consumption_kwh_stat | journalier en kWh|
 |sensor.[device]_[pce-alias]_consumption_cost_stat | coût journalier|
+
+Statistiques générés pour les chiffres 'publiés' ( périodiqeus):
+| Nom | Contien|
+| ---| ---| 
 |sensor.[device]_[pce-alias]_consumption_pub_stat | périodiques en m3|
 |sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | périodiques en kWh|
-|sensor.[device]_[pce-alias]_consumption_cost_pub_stat | coût périodiquet|
+|sensor.[device]_[pce-alias]_consumption_cost_pub_stat | coût périodique|
 
 Vous pouvez ajouter ces capteurs à votre tableau d'Energie.
 
