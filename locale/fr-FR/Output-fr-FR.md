@@ -221,9 +221,10 @@ Statistiques générés pour les chiffres 'publiés' ( périodiqeus):
 |sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | périodiques en kWh|
 |sensor.[device]_[pce-alias]_consumption_cost_pub_stat | coût périodique|
 
-Vous pouvez ajouter ces capteurs à votre tableau d'Energie.
+Vous pouvez ajouter ces capteurs à votre tableau d'Energie selon vos intérêts
+Il faut ignorer l'erreur ou avertissement. Gazpar_2_MQTT fournisse des sensors factice qui répresentent les statistiques long terme. Ces sensors ne doivent pas générer des statistiques eu même. La seule option fourni par HA est state_classe "measurement" mais il reste une petite inconsistence au nibeau de l'attribut ```last_reset``` qui n'est pas facile à éviter (suggestions bienvenus). 
 
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f6d858d1-0d9a-486c-8e1d-faba555db0e1)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/5bd32e97-485e-4a7e-a164-e2599758230f)
 
 ## 5. Apexcharts
 
