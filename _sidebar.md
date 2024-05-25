@@ -10,4 +10,4 @@
 * **[🛠️ Docker Compose parameters](https://github.com/vingerha/gazpar_2_mqtt/wiki/Docker-compose-parameters)**
 * **[⤵️ Import prices](https://github.com/vingerha/gazpar_2_mqtt/wiki/Importing-prices)**
 * **[⚙️ Output](https://github.com/vingerha/gazpar_2_mqtt/wiki/Output)**
-* **[⚙️ Problems](https://github.com/vingerha/gazpar_2_mqtt/wiki/Problems)**
+* **[⚙️ Problems](https://github.com/vingerha/gazpar_2_mqtt/wiki/99.-Problems)**
