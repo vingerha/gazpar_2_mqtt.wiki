@@ -196,23 +196,23 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated
 
 
 Generated statistics:
-| Nom | Contien|
+| Nom | Contains|
 | ---| ---| 
-|sensor.[device]_[pce-alias]_consumption_stat | for daily figures in m3|
-|sensor.[device]_[pce-alias]_consumption_kwh_stat | for daily figures in kWh|
-|sensor.[device]_[pce-alias]_consumption_cost_stat | daily cost|
-|sensor.[device]_[pce-alias]_consumption_pub_stat | for periodic figures in m3|
-|sensor.[device]_[pce-alias]_consumption_kwh_pub_stat | for periodic figures in kWh|
-|sensor.[device]_[pce-alias]_consumption_cost_pub_stat | periodic cost|
+|gazpar:[device]_[pce-alias]_consumption_stat | for daily figures in m3|
+|gazpar:[device]_[pce-alias]_consumption_kwh_stat | for daily figures in kWh|
+|gazpar:[device]_[pce-alias]_consumption_cost_stat | daily cost|
+
+and for the periodic "published" figures
+| Nom | Contains|
+| ---| ---| 
+|gazpar:[device]_[pce-alias]_consumption_pub_stat | for periodic figures in m3|
+|gazpar:[device]_[pce-alias]_consumption_kwh_pub_stat | for periodic figures in kWh|
+|gazpar:[device]_[pce-alias]_consumption_cost_pub_stat | periodic cost|
 
 You can add these sensor to your Energy dashboard, noting that this sensor only (!) exists as a long term statistic
 
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/928428dc-6923-455b-8348-f2ba24caa0d4)
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/f9bb3af4-7805-481a-95ca-64ce47bcaefb)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/465f4be9-8e47-4a53-b00f-9d466fcf89a1)
 
-## 5. Apexcharts
-
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/6ec8bfa7-5f3f-4f91-96fc-f221e695906b)
 
 
 
