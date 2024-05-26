@@ -223,10 +223,4 @@ Statistiques générés pour les chiffres 'publiés' ( périodiqeus):
 
 Vous pouvez ajouter ces capteurs à votre tableau d'Energie selon vos intérêts
 
-Il faut ignorer l'erreur ou avertissement. Gazpar_2_MQTT fournisse des sensors factice qui répresentent les statistiques long terme. Ces sensors ne doivent pas générer des statistiques eu même. La seule option fourni par HA est state_classe "measurement" mais il reste une petite inconsistence au nibeau de l'attribut ```last_reset``` qui n'est pas facile à éviter (suggestions bienvenus). 
-
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/5bd32e97-485e-4a7e-a164-e2599758230f)
-
-## 5. Apexcharts
-En utilisant les sensor factices (voir dessus), Apexcharts est disponible aussi
-![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/a6537ec4-89ca-4ee2-939b-505faacb6e39)
+![image](https://github.com/vingerha/gazpar_2_mqtt/assets/44190435/c9cee9d8-3415-4380-ad7b-ff7fdc1b9618)
