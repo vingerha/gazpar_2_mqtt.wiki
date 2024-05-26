@@ -211,7 +211,7 @@ Statistiques générés pur les chiffres 'journalier':
 | Nom | Contien|
 | ---| ---| 
 | gazpar:[device]_[pce-alias]_consumption_stat | journalier en m3|
-| gazpar:|s[device]_[pce-alias]_consumption_kwh_stat | journalier en kWh|
+| gazpar:[device]_[pce-alias]_consumption_kwh_stat | journalier en kWh|
 | gazpar:[device]_[pce-alias]_consumption_cost_stat | coût journalier|
 
 Statistiques générés pour les chiffres 'publiés' ( périodiqeus):
