@@ -196,6 +196,8 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (use the Long Term Access token, generated
 
 
 Generated statistics:
+**Please note that these statistics are imported, they donot exist as entities with the same name**
+
 | Nom | Contains|
 | ---| ---| 
 |gazpar:[device]_[pce-alias]_consumption_stat | for daily figures in m3|
