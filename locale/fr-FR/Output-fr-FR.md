@@ -189,7 +189,7 @@ Pour intégrer ce tableau de bord dans Grafana, copiez/collez le contenu du fich
 
 ## 4. Statistiques à long terme
 
-Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés dans docker-compose.yml (ou param.py).
+Pour utiliser les statistiques à long terme, vous devez utiliser les paramètres appropriés.
 Créez un jeton d'accès à long terme dans HA et utilisez-le.
 
 Parmêtres nécessaires (webservice)
@@ -208,6 +208,9 @@ HASS_LTS_TOKEN=98724kjhawelkj....etc. (utilisez Jeton d'accès longue durée)
 ```
 
 Statistiques générés pur les chiffres 'journalier':
+
+**Notez bien que les statistiques sont importés, ils n'existe pas (!) commes entité avec le même nom**
+
 | Nom | Contien|
 | ---| ---| 
 | gazpar:[device]_[pce-alias]_consumption_stat | journalier en m3|
