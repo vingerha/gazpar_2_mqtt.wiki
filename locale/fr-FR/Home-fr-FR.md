@@ -1,7 +1,6 @@
 gazpar_2_mqtt est un script Python qui permet de récupérer les données du site Web de GRDF et de les publier sur un broker MQTT.
 
 Les entrées MQTT peuvent être utilisées, entre autres, dans Home Assistant.
-Pour le moment, il n'est disponible que sous forme de conteneur docker et **pas (encore) en tant qu'addon HAOS**.
 
 Comment le configurer :
 
