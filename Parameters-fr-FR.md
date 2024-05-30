@@ -33,7 +33,7 @@ Optionnels :
 | **HASS_LTS_HOST**       | Serveur/hôte Home Assistant                                       | http://192.168.x.y:8123 |
 | **THRESOLD_PERCENTAGE** | Pourcentage du seuil à atteindre                                 | 80                   |
 | **PRICE_PATH**          | Chemin vers le fichier price.csv                                 | /data                |
-| **PRICE_KWH_DEFAULT**   | Prix de l'énergie en € par kWh                                 | 0.04                 |
+| **PRICE_KWH_DEFAULT**   | Prix de l'énergie en € par kWh                                 | 0.07               |
 | **PRICE_FIX_DEFAULT**   | Prix fixe en € par jour                                       | 0.9                 |
 | **INFLUXDB_ENABLE**     | Activer l'export vers Influxdb v2                                       | False                |
 | **INFLUXDB_HOST**       | Hôte d'Influxdb                                               |                      |
