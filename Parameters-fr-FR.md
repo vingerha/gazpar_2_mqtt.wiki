@@ -34,7 +34,7 @@ Optionnels :
 | **THRESOLD_PERCENTAGE** | Pourcentage du seuil à atteindre                                 | 80                   |
 | **PRICE_PATH**          | Chemin vers le fichier price.csv                                 | /data                |
 | **PRICE_KWH_DEFAULT**   | Prix de l'énergie en € par kWh                                 | 0.04                 |
-| **PRICE_FIX_DEFAULT**   | Prix fixe en € par jour                                       | 0.0                  |
+| **PRICE_FIX_DEFAULT**   | Prix fixe en € par jour                                       | 0.9                 |
 | **INFLUXDB_ENABLE**     | Activer l'export vers Influxdb v2                                       | False                |
 | **INFLUXDB_HOST**       | Hôte d'Influxdb                                               |                      |
 | **INFLUXDB_PORT**       | Port d'Influxdb                                               | 8086                 |
